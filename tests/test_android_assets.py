@@ -20,6 +20,10 @@ class PrepareAssetsTests(unittest.TestCase):
         self.source = self.root / 'wenxin-android'
         self.assets = self.source / 'app/src/main/assets/shared'
         self.assets.mkdir(parents=True)
+        (self.assets / 'essay.txt').write_text('漢字輸入\t50\n', encoding='utf-8')
+        character_map = self.source / 'app/src/main/jni/OpenCC/data/dictionary/TSCharacters.txt'
+        character_map.parent.mkdir(parents=True)
+        character_map.write_text('漢\t汉\n', encoding='utf-8')
         self.output = self.source / 'app/build/prepared-assets/shared'
         self.root_patch = patch.object(prepare, 'ROOT', self.root)
         self.root_patch.start()

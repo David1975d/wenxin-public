@@ -5,6 +5,7 @@ import pathlib
 import re
 import shutil
 import sqlite3
+from contextlib import closing
 import subprocess
 import unicodedata
 import urllib.request
@@ -186,7 +187,7 @@ def prepare_continuations(shared, character_map):
                 tails = by_prefix.setdefault(mode + prefix, {})
                 tails[tail] = max(tails.get(tail, 0), frequency)
 
-    with sqlite3.connect(shared / 'wenxin-continuations.db') as db:
+    with closing(sqlite3.connect(shared / 'wenxin-continuations.db')) as db, db:
         db.execute('CREATE TABLE tails (prefix TEXT PRIMARY KEY, words TEXT NOT NULL) WITHOUT ROWID')
         db.executemany('INSERT INTO tails VALUES (?, ?)', (
             (prefix, ' '.join(sorted(tails, key=lambda tail: (-tails[tail], tail))[:4]))
