@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+patch:
+  schema_list:
+    - schema: luna_pinyin_simp
+    - schema: wenxin_t9
+    - schema: wenxin_pinyin_exact
+    - schema: double_pinyin
+    - schema: double_pinyin_flypy
+    - schema: wubi86
+    - schema: wenxin_en
+    - schema: wenxin_fr
+    - schema: wenxin_es

@@ -1,0 +1,20 @@
+.build-cache/
+*.apk
+local.properties
+__pycache__/
+
+# Local credentials, device exports and build products
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+outputs/
+dist/
+
+# Generated previews and historical device screenshots
+/tests/device-*/
+/design/ui-preview/*.png
+/design/app-icon/*.png
+!/design/app-icon/approved-rose-aperture.png

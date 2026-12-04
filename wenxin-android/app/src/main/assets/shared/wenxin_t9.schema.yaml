@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+__include: luna_pinyin_simp.schema:/
+schema:
+  schema_id: wenxin_t9
+  name: 九键拼音
+  version: "1"
+  dependencies: [stroke]
+translator:
+  prism: wenxin_t9
+  enable_correction: false
+  enable_word_completion: true
+speller:
+  alphabet: "23456789"
+  initials: "23456789"
+  delimiter: " '"
+  algebra:
+    - "xlit|abcdefghijklmnopqrstuvwxyz|22233344455566677778889999|"
+recognizer:
+  patterns: {}
+key_binder:
+  bindings:
+    - { when: composing, accept: 1, send: apostrophe }

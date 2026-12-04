@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wenxin_daily_review">每日回顾</string>
+    <string name="wenxin_settings">设置</string>
+    <string name="wenxin_privacy">记录与隐私</string>
+    <string name="wenxin_system">系统与兼容性</string>
+    <string name="wenxin_no_review">还没有每日回顾</string>
+    <string name="wenxin_no_review_summary">这里将呈现一天中值得记住的事情，以及反复出现的关注点。只有你允许记录的输入，才会成为回顾的材料。</string>
+    <string name="wenxin_recording_off">输入记录尚未开启</string>
+    <string name="wenxin_recording_off_summary">当前版本仅提供基础输入，不采集问心记录，也不会上传输入内容进行分析。</string>
+    <string name="wenxin_privacy_choices">由你选择</string>
+    <string name="wenxin_privacy_choices_summary">问心记录与云端分析分别征求同意；暂停记录不影响打字。记录能力开放后，你可以暂停、恢复或删除记录。</string>
+    <string name="wenxin_system_summary">首版面向 Android。每日回顾按当地自然日归档；后台任务可能延后，午夜并不意味着立即提醒。</string>
+    <string name="wenxin_enable_keyboard">启用或切换输入法</string>
+    <string name="wenxin_keyboard_settings">打开系统输入法设置</string>
+    <string name="wenxin_source_title">开源基础</string>
+    <string name="wenxin_source_summary">基于同文输入法 Trime v3.3.12 与 Rime 改造，保留原作者署名及许可证。许可证可在关于页面查看。</string>
+</resources>

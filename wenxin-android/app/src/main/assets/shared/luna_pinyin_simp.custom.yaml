@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+patch:
+  schema/name: 简体拼音
+  translator/enable_correction: true
+  translator/enable_word_completion: true

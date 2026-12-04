@@ -1,0 +1,12 @@
+{
+  "release": "https://github.com/osfans/trime/releases/tag/v3.3.12",
+  "tag": "v3.3.12",
+  "upstreamCommit": "e09ac7114fa067904ed358e82d499516cb423ff4",
+  "asset": "com.osfans.trime-v3.3.12-0-ge09ac711-arm64-v8a-release.apk",
+  "url": "https://github.com/osfans/trime/releases/download/v3.3.12/com.osfans.trime-v3.3.12-0-ge09ac711-arm64-v8a-release.apk",
+  "sha256": "c727d509cbae8ba6a6b3616f57ea299d46bb13072812342811d03aea0bc3cb98",
+  "abi": "arm64-v8a",
+  "libraries": {
+    "lib/arm64-v8a/librime_jni.so": "6e2543f874f247016d791c91ab82e53979157f217be80efc472c9537afaff75f"
+  }
+}

@@ -1,0 +1,1437 @@
+{
+  "config_version": "2.5",
+  "name": "问心",
+  "author": "Wenxin",
+  "style": {
+    "keyboard_height": 248,
+    "keyboard_height_land": 196,
+    "keyboard_padding": 3,
+    "keyboard_padding_left": 0,
+    "keyboard_padding_right": 0,
+    "keyboard_padding_bottom": 12,
+    "keyboard_padding_land": 24,
+    "keyboard_padding_land_bottom": 8,
+    "key_width": 10,
+    "key_height": 62,
+    "horizontal_gap": 4,
+    "vertical_gap": 8,
+    "round_corner": 9,
+    "key_border": 1,
+    "shadow_radius": 0,
+    "key_text_size": 21,
+    "key_long_text_size": 16,
+    "symbol_text_size": 9,
+    "key_text_offset_y": 0,
+    "key_symbol_offset_y": 0,
+    "candidate_view_height": 42,
+    "candidate_text_size": 18,
+    "candidate_padding": 12,
+    "candidate_spacing": 6,
+    "candidate_corner_radius": 7,
+    "comment_text_size": 9,
+    "label_text_size": 12,
+    "preview_text_size": 28,
+    "preview_height": 64,
+    "enter_label_mode": 0,
+    "enter_labels": {
+      "go": "前往",
+      "done": "完成",
+      "next": "下一个",
+      "pre": "上一个",
+      "search": "搜索",
+      "send": "发送",
+      "default": "ic@keyboard_return"
+    }
+  },
+  "preedit": {
+    "horizontal_padding": 10,
+    "foreground": {
+      "font_size": 16
+    }
+  },
+  "window": {
+    "foreground": {
+      "text_font_size": 18,
+      "label_font_size": 12,
+      "comment_font_size": 9
+    }
+  },
+  "preset_color_schemes": {
+    "default": {
+      "name": "问心米白",
+      "back_color": "#FBF8F1",
+      "border_color": "#EAE3D8",
+      "text_color": "#48423D",
+      "candidate_text_color": "#48423D",
+      "candidate_separator_color": "#FBF8F1",
+      "candidate_background": "#FBF8F1",
+      "comment_text_color": "#75695E",
+      "hilited_candidate_text_color": "#8C5159",
+      "hilited_candidate_back_color": "#F4E6E4",
+      "hilited_candidate_button_color": "#F1E9E0",
+      "hilited_text_color": "#8C5159",
+      "hilited_back_color": "#F1E9E0",
+      "label_color": "#75695E",
+      "key_back_color": "#FFFDFA",
+      "key_text_color": "#48423D",
+      "key_border_color": "#EAE3D8",
+      "key_symbol_color": "#75695E",
+      "function_back_color": "#F1E9E0",
+      "hilited_key_back_color": "#EFE0D9",
+      "hilited_key_text_color": "#48423D",
+      "hilited_key_border_color": "#EAE3D8",
+      "hilited_key_symbol_color": "#48423D",
+      "off_key_back_color": "#F1E9E0",
+      "off_key_text_color": "#48423D",
+      "on_key_back_color": "#EDD9D7",
+      "on_key_text_color": "#8C5159",
+      "root_background": "#FBF8F1",
+      "keyboard_back_color": "#FBF8F1",
+      "liquid_keyboard_background": "#FBF8F1",
+      "text_back_color": "#FBF8F1",
+      "popup_back_color": "#FFFDFA",
+      "popup_text_color": "#48423D",
+      "shadow_color": "#00000000"
+    }
+  },
+  "liquid_keyboard": {
+    "side_tabs": true,
+    "single_width": 40,
+    "key_height": 52,
+    "margin_x": 0,
+    "keyboards": [
+      "常用",
+      "中文",
+      "英文",
+      "网络",
+      "表情"
+    ],
+    "常用": {
+      "type": "SINGLE",
+      "keys": [
+        "？",
+        "“",
+        "。",
+        "@",
+        "！",
+        "……",
+        "《",
+        "（",
+        "，",
+        "、",
+        "—",
+        "~",
+        "；",
+        "：",
+        "✓",
+        "×",
+        "#",
+        "-",
+        "·",
+        ".com",
+        "/",
+        "=",
+        "+",
+        "|",
+        "&",
+        "%",
+        "^",
+        "￥",
+        "$"
+      ]
+    },
+    "中文": {
+      "type": "SINGLE",
+      "keys": [
+        "，",
+        "。",
+        "！",
+        "？",
+        "、",
+        "；",
+        "：",
+        "·",
+        "…",
+        "—",
+        "～",
+        "「",
+        "」",
+        "『",
+        "』",
+        "“",
+        "”",
+        "‘",
+        "’",
+        "《",
+        "》",
+        "〈",
+        "〉",
+        "（",
+        "）",
+        "【",
+        "】",
+        "〔",
+        "〕",
+        "［",
+        "］",
+        "｛",
+        "｝",
+        "％",
+        "＃",
+        "＆",
+        "＠",
+        "＊",
+        "……",
+        "——"
+      ]
+    },
+    "英文": {
+      "type": "SINGLE",
+      "keys": [
+        ",",
+        ".",
+        "!",
+        "?",
+        ";",
+        ":",
+        "'",
+        "\"",
+        "-",
+        "_",
+        "/",
+        "\\",
+        "(",
+        ")",
+        "[",
+        "]",
+        "{",
+        "}",
+        "<",
+        ">",
+        "@",
+        "#",
+        "$",
+        "%",
+        "&",
+        "*",
+        "+",
+        "=",
+        "~",
+        "^",
+        "`",
+        "|"
+      ]
+    },
+    "网络": {
+      "type": "SINGLE",
+      "keys": [
+        ".com",
+        ".cn",
+        ".net",
+        ".org",
+        "www.",
+        "https://",
+        "http://",
+        "ftp://",
+        "@qq.com",
+        "@163.com",
+        "@outlook.com",
+        "@gmail.com",
+        "@hotmail.com",
+        ".edu",
+        ".gov",
+        ".io"
+      ]
+    },
+    "表情": {
+      "type": "SINGLE",
+      "keys": [
+        "😀",
+        "😊",
+        "😂",
+        "🤣",
+        "😅",
+        "🙂",
+        "🙃",
+        "😉",
+        "😍",
+        "🥰",
+        "😘",
+        "🤗",
+        "🤔",
+        "😌",
+        "😎",
+        "😢",
+        "😭",
+        "😤",
+        "😮",
+        "🙏",
+        "👍",
+        "👏",
+        "🤝",
+        "✨",
+        "❤️",
+        "🌷",
+        "🌿",
+        "☀️",
+        "🌙",
+        "🎉"
+      ]
+    }
+  },
+  "tool_bar": {
+    "primary_button": {
+      "action": "Keyboard_tools",
+      "size": [
+        42,
+        42
+      ],
+      "foreground": {
+        "style": "ic@view_grid_outline",
+        "font_size": 18,
+        "padding": 11
+      }
+    },
+    "buttons": [
+      {
+        "action": "Hide",
+        "size": [
+          42,
+          42
+        ],
+        "foreground": {
+          "style": "ic@chevron_down",
+          "font_size": 18,
+          "padding": 11
+        }
+      },
+      {
+        "action": "Keyboard_voice",
+        "size": [
+          42,
+          42
+        ],
+        "foreground": {
+          "style": "ic@microphone_outline",
+          "font_size": 18,
+          "padding": 11
+        }
+      },
+      {
+        "action": "Keyboard_editor",
+        "size": [
+          42,
+          42
+        ],
+        "foreground": {
+          "style": "ic@cursor_text",
+          "font_size": 18,
+          "padding": 11
+        }
+      },
+      {
+        "action": "Keyboard_emoji",
+        "size": [
+          42,
+          42
+        ],
+        "foreground": {
+          "style": "ic@emoticon_outline",
+          "font_size": 18,
+          "padding": 11
+        }
+      },
+      {
+        "action": "Keyboard_layouts",
+        "size": [
+          42,
+          42
+        ],
+        "foreground": {
+          "style": "ic@keyboard_outline",
+          "font_size": 18,
+          "padding": 11
+        }
+      }
+    ],
+    "button_spacing": 0,
+    "spread_buttons": true
+  },
+  "preset_keys": {
+    "Wenxin_t9_1": {
+      "send": "1",
+      "label": "分词"
+    },
+    "Wenxin_t9_2": {
+      "send": "2",
+      "label": "ABC"
+    },
+    "Wenxin_t9_3": {
+      "send": "3",
+      "label": "DEF"
+    },
+    "Wenxin_t9_4": {
+      "send": "4",
+      "label": "GHI"
+    },
+    "Wenxin_t9_5": {
+      "send": "5",
+      "label": "JKL"
+    },
+    "Wenxin_t9_6": {
+      "send": "6",
+      "label": "MNO"
+    },
+    "Wenxin_t9_7": {
+      "send": "7",
+      "label": "PQRS"
+    },
+    "Wenxin_t9_8": {
+      "send": "8",
+      "label": "TUV"
+    },
+    "Wenxin_t9_9": {
+      "send": "9",
+      "label": "WXYZ"
+    },
+    "Wenxin_layout_switch": {
+      "command": "wenxin_keyboard_layouts",
+      "label": "布局"
+    },
+    "Wenxin_t9_language": {
+      "send": "Language_switch",
+      "label": "中/英"
+    },
+    "Wenxin_comma": {
+      "command": "wenxin_punctuation",
+      "option": ","
+    },
+    "Wenxin_period": {
+      "command": "wenxin_punctuation",
+      "option": "."
+    },
+    "Shift_L": {
+      "label": "ic@arrow_up_bold_outline",
+      "send": "Shift_L",
+      "shift_lock": "ascii_long"
+    },
+    "BackSpace": {
+      "label": "ic@backspace_outline",
+      "send": "BackSpace",
+      "repeatable": true
+    },
+    "Return": {
+      "label": "enter_labels",
+      "send": "Return"
+    },
+    "space": {
+      "label": "ic@keyboard_space",
+      "send": "space",
+      "functional": false
+    },
+    "Mode_switch": {
+      "toggle": "ascii_mode",
+      "send": "SWITCH_CHARSET",
+      "states": [
+        "中/英",
+        "英/中"
+      ]
+    },
+    "Keyboard_number": {
+      "label": "123",
+      "send": "Eisu_toggle",
+      "select": "number"
+    },
+    "Keyboard_symbols": {
+      "label": "符",
+      "send": "FUNCTION",
+      "command": "liquid_keyboard",
+      "option": "常用"
+    },
+    "Keyboard_symbols_english": {
+      "label": "符",
+      "send": "FUNCTION",
+      "command": "liquid_keyboard",
+      "option": "英文"
+    },
+    "Keyboard_emoji": {
+      "label": "表情",
+      "send": "FUNCTION",
+      "command": "liquid_keyboard",
+      "option": "表情"
+    },
+    "Keyboard_default": {
+      "label": "返回",
+      "send": "Eisu_toggle",
+      "select": ".default"
+    },
+    "Keyboard_previous": {
+      "label": "返回",
+      "send": "Eisu_toggle",
+      "select": ".last"
+    },
+    "Keyboard_editor": {
+      "label": "文字编辑",
+      "send": "Eisu_toggle",
+      "select": "editor"
+    },
+    "Keyboard_tools": {
+      "label": "键盘功能",
+      "send": "FUNCTION",
+      "command": "wenxin_keyboard_tools"
+    },
+    "Keyboard_layouts": {
+      "label": "键盘布局",
+      "send": "FUNCTION",
+      "command": "wenxin_keyboard_layouts"
+    },
+    "Keyboard_voice": {
+      "label": "语音输入",
+      "send": "FUNCTION",
+      "command": "wenxin_keyboard_voice"
+    },
+    "Hide": {
+      "label": "收起",
+      "send": "BACK"
+    },
+    "select_all": {
+      "label": "全选",
+      "send": "Control+a"
+    },
+    "cut": {
+      "label": "剪切",
+      "send": "Control+x"
+    },
+    "copy": {
+      "label": "复制",
+      "send": "Control+c"
+    },
+    "paste": {
+      "label": "粘贴",
+      "send": "Control+v"
+    },
+    "Left": {
+      "label": "←",
+      "send": "Left",
+      "repeatable": true
+    },
+    "Right": {
+      "label": "→",
+      "send": "Right",
+      "repeatable": true
+    },
+    "Up": {
+      "label": "↑",
+      "send": "Up",
+      "repeatable": true
+    },
+    "Down": {
+      "label": "↓",
+      "send": "Down",
+      "repeatable": true
+    },
+    "Home": {
+      "label": "行首",
+      "send": "Home",
+      "repeatable": true
+    },
+    "End": {
+      "label": "行尾",
+      "send": "End",
+      "repeatable": true
+    }
+  },
+  "preset_keyboards": {
+    "wenxin_t9": {
+      "name": "九键拼音",
+      "width": 24,
+      "height": 62,
+      "ascii_mode": 0,
+      "ascii_keyboard": "qwerty",
+      "lock": true,
+      "keys": [
+        {
+          "click": "Keyboard_symbols",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Wenxin_t9_1",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_2",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_3",
+          "width": 24
+        },
+        {
+          "click": "BackSpace",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Wenxin_comma",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Wenxin_t9_4",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_5",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_6",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_period",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Keyboard_number",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Wenxin_t9_7",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_8",
+          "width": 24
+        },
+        {
+          "click": "Wenxin_t9_9",
+          "width": 24
+        },
+        {
+          "click": "Return",
+          "width": 14,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "Wenxin_layout_switch",
+          "width": 26,
+          "key_back_color": "function_back_color"
+        },
+        {
+          "click": "space",
+          "width": 48
+        },
+        {
+          "click": "Wenxin_t9_language",
+          "width": 26,
+          "key_back_color": "function_back_color"
+        }
+      ]
+    },
+    "default": {
+      "name": "字母",
+      "author": "Wenxin",
+      "width": 10,
+      "height": 62,
+      "ascii_mode": 0,
+      "lock": true,
+      "label_transform": "uppercase",
+      "keys": [
+        {
+          "click": "q",
+          "width": 10,
+          "label": "Q"
+        },
+        {
+          "click": "w",
+          "width": 10,
+          "label": "W"
+        },
+        {
+          "click": "e",
+          "width": 10,
+          "label": "E"
+        },
+        {
+          "click": "r",
+          "width": 10,
+          "label": "R"
+        },
+        {
+          "click": "t",
+          "width": 10,
+          "label": "T"
+        },
+        {
+          "click": "y",
+          "width": 10,
+          "label": "Y"
+        },
+        {
+          "click": "u",
+          "width": 10,
+          "label": "U"
+        },
+        {
+          "click": "i",
+          "width": 10,
+          "label": "I"
+        },
+        {
+          "click": "o",
+          "width": 10,
+          "label": "O"
+        },
+        {
+          "click": "p",
+          "width": 10,
+          "label": "P"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "a",
+          "width": 10,
+          "label": "A"
+        },
+        {
+          "click": "s",
+          "width": 10,
+          "label": "S"
+        },
+        {
+          "click": "d",
+          "width": 10,
+          "label": "D"
+        },
+        {
+          "click": "f",
+          "width": 10,
+          "label": "F"
+        },
+        {
+          "click": "g",
+          "width": 10,
+          "label": "G"
+        },
+        {
+          "click": "h",
+          "width": 10,
+          "label": "H"
+        },
+        {
+          "click": "j",
+          "width": 10,
+          "label": "J"
+        },
+        {
+          "click": "k",
+          "width": 10,
+          "label": "K"
+        },
+        {
+          "click": "l",
+          "width": 10,
+          "label": "L"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "Shift_L",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "z",
+          "width": 10,
+          "label": "Z"
+        },
+        {
+          "click": "x",
+          "width": 10,
+          "label": "X"
+        },
+        {
+          "click": "c",
+          "width": 10,
+          "label": "C"
+        },
+        {
+          "click": "v",
+          "width": 10,
+          "label": "V"
+        },
+        {
+          "click": "b",
+          "width": 10,
+          "label": "B"
+        },
+        {
+          "click": "n",
+          "width": 10,
+          "label": "N"
+        },
+        {
+          "click": "m",
+          "width": 10,
+          "label": "M"
+        },
+        {
+          "click": "BackSpace",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "Keyboard_symbols",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17,
+          "ascii": "Keyboard_symbols_english"
+        },
+        {
+          "click": "Keyboard_number",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17
+        },
+        {
+          "click": "Wenxin_comma",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "space",
+          "width": 28,
+          "key_text_size": 28,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Wenxin_period",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Mode_switch",
+          "width": 14,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 15
+        },
+        {
+          "click": "Return",
+          "width": 16,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 28
+        }
+      ]
+    },
+    "qwerty": {
+      "name": "字母",
+      "author": "Wenxin",
+      "width": 10,
+      "height": 62,
+      "ascii_mode": 0,
+      "lock": true,
+      "label_transform": "uppercase",
+      "keys": [
+        {
+          "click": "q",
+          "width": 10,
+          "label": "Q"
+        },
+        {
+          "click": "w",
+          "width": 10,
+          "label": "W"
+        },
+        {
+          "click": "e",
+          "width": 10,
+          "label": "E"
+        },
+        {
+          "click": "r",
+          "width": 10,
+          "label": "R"
+        },
+        {
+          "click": "t",
+          "width": 10,
+          "label": "T"
+        },
+        {
+          "click": "y",
+          "width": 10,
+          "label": "Y"
+        },
+        {
+          "click": "u",
+          "width": 10,
+          "label": "U"
+        },
+        {
+          "click": "i",
+          "width": 10,
+          "label": "I"
+        },
+        {
+          "click": "o",
+          "width": 10,
+          "label": "O"
+        },
+        {
+          "click": "p",
+          "width": 10,
+          "label": "P"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "a",
+          "width": 10,
+          "label": "A"
+        },
+        {
+          "click": "s",
+          "width": 10,
+          "label": "S"
+        },
+        {
+          "click": "d",
+          "width": 10,
+          "label": "D"
+        },
+        {
+          "click": "f",
+          "width": 10,
+          "label": "F"
+        },
+        {
+          "click": "g",
+          "width": 10,
+          "label": "G"
+        },
+        {
+          "click": "h",
+          "width": 10,
+          "label": "H"
+        },
+        {
+          "click": "j",
+          "width": 10,
+          "label": "J"
+        },
+        {
+          "click": "k",
+          "width": 10,
+          "label": "K"
+        },
+        {
+          "click": "l",
+          "width": 10,
+          "label": "L"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "Shift_L",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "z",
+          "width": 10,
+          "label": "Z"
+        },
+        {
+          "click": "x",
+          "width": 10,
+          "label": "X"
+        },
+        {
+          "click": "c",
+          "width": 10,
+          "label": "C"
+        },
+        {
+          "click": "v",
+          "width": 10,
+          "label": "V"
+        },
+        {
+          "click": "b",
+          "width": 10,
+          "label": "B"
+        },
+        {
+          "click": "n",
+          "width": 10,
+          "label": "N"
+        },
+        {
+          "click": "m",
+          "width": 10,
+          "label": "M"
+        },
+        {
+          "click": "BackSpace",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "Keyboard_symbols",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17,
+          "ascii": "Keyboard_symbols_english"
+        },
+        {
+          "click": "Keyboard_number",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17
+        },
+        {
+          "click": "Wenxin_comma",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "space",
+          "width": 28,
+          "key_text_size": 28,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Wenxin_period",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Mode_switch",
+          "width": 14,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 15
+        },
+        {
+          "click": "Return",
+          "width": 16,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 28
+        }
+      ]
+    },
+    "letter": {
+      "name": "字母",
+      "author": "Wenxin",
+      "width": 10,
+      "height": 62,
+      "ascii_mode": 1,
+      "lock": false,
+      "label_transform": "uppercase",
+      "keys": [
+        {
+          "click": "q",
+          "width": 10,
+          "label": "Q"
+        },
+        {
+          "click": "w",
+          "width": 10,
+          "label": "W"
+        },
+        {
+          "click": "e",
+          "width": 10,
+          "label": "E"
+        },
+        {
+          "click": "r",
+          "width": 10,
+          "label": "R"
+        },
+        {
+          "click": "t",
+          "width": 10,
+          "label": "T"
+        },
+        {
+          "click": "y",
+          "width": 10,
+          "label": "Y"
+        },
+        {
+          "click": "u",
+          "width": 10,
+          "label": "U"
+        },
+        {
+          "click": "i",
+          "width": 10,
+          "label": "I"
+        },
+        {
+          "click": "o",
+          "width": 10,
+          "label": "O"
+        },
+        {
+          "click": "p",
+          "width": 10,
+          "label": "P"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "a",
+          "width": 10,
+          "label": "A"
+        },
+        {
+          "click": "s",
+          "width": 10,
+          "label": "S"
+        },
+        {
+          "click": "d",
+          "width": 10,
+          "label": "D"
+        },
+        {
+          "click": "f",
+          "width": 10,
+          "label": "F"
+        },
+        {
+          "click": "g",
+          "width": 10,
+          "label": "G"
+        },
+        {
+          "click": "h",
+          "width": 10,
+          "label": "H"
+        },
+        {
+          "click": "j",
+          "width": 10,
+          "label": "J"
+        },
+        {
+          "click": "k",
+          "width": 10,
+          "label": "K"
+        },
+        {
+          "click": "l",
+          "width": 10,
+          "label": "L"
+        },
+        {
+          "width": 5
+        },
+        {
+          "click": "Shift_L",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "z",
+          "width": 10,
+          "label": "Z"
+        },
+        {
+          "click": "x",
+          "width": 10,
+          "label": "X"
+        },
+        {
+          "click": "c",
+          "width": 10,
+          "label": "C"
+        },
+        {
+          "click": "v",
+          "width": 10,
+          "label": "V"
+        },
+        {
+          "click": "b",
+          "width": 10,
+          "label": "B"
+        },
+        {
+          "click": "n",
+          "width": 10,
+          "label": "N"
+        },
+        {
+          "click": "m",
+          "width": 10,
+          "label": "M"
+        },
+        {
+          "click": "BackSpace",
+          "width": 15,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 27
+        },
+        {
+          "click": "Keyboard_symbols",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17,
+          "ascii": "Keyboard_symbols_english"
+        },
+        {
+          "click": "Keyboard_number",
+          "width": 12,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17
+        },
+        {
+          "click": "Wenxin_comma",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "space",
+          "width": 28,
+          "key_text_size": 28,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Wenxin_period",
+          "width": 9,
+          "key_text_offset_y": 0
+        },
+        {
+          "click": "Mode_switch",
+          "width": 14,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 15
+        },
+        {
+          "click": "Return",
+          "width": 16,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 28
+        }
+      ],
+      "reset_ascii_mode": true
+    },
+    "number": {
+      "name": "数字",
+      "width": 25,
+      "height": 62,
+      "ascii_mode": 1,
+      "keys": [
+        {
+          "click": "KP_1",
+          "width": 25
+        },
+        {
+          "click": "KP_2",
+          "width": 25
+        },
+        {
+          "click": "KP_3",
+          "width": 25
+        },
+        {
+          "click": "BackSpace",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 24
+        },
+        {
+          "click": "KP_4",
+          "width": 25
+        },
+        {
+          "click": "KP_5",
+          "width": 25
+        },
+        {
+          "click": "KP_6",
+          "width": 25
+        },
+        {
+          "click": "+",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 24
+        },
+        {
+          "click": "KP_7",
+          "width": 25
+        },
+        {
+          "click": "KP_8",
+          "width": 25
+        },
+        {
+          "click": "KP_9",
+          "width": 25
+        },
+        {
+          "click": "-",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 24
+        },
+        {
+          "click": "Keyboard_default",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17
+        },
+        {
+          "click": "KP_0",
+          "width": 25
+        },
+        {
+          "click": "Keyboard_symbols",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 17
+        },
+        {
+          "click": "Return",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 26
+        }
+      ]
+    },
+    "editor": {
+      "name": "文字编辑",
+      "width": 25,
+      "height": 62,
+      "ascii_mode": 1,
+      "keys": [
+        {
+          "click": "select_all",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "cut",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "copy",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "paste",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Home",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Up",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Down",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "End",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Left",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Right",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "BackSpace",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        },
+        {
+          "click": "Keyboard_previous",
+          "width": 25,
+          "key_back_color": "function_back_color",
+          "key_text_offset_y": 0,
+          "key_text_size": 16
+        }
+      ]
+    }
+  }
+}

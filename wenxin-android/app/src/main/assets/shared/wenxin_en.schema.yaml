@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+schema:
+  schema_id: wenxin_en
+  name: 英语
+  version: "1"
+
+switches:
+  - name: ascii_mode
+    reset: 0
+  - name: ascii_punct
+    reset: 1
+
+engine:
+  processors: [ascii_composer, speller, selector, navigator, express_editor]
+  segmentors: [ascii_segmentor, abc_segmentor, fallback_segmentor]
+  translators: [table_translator, echo_translator]
+  filters: [uniquifier]
+
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: "'"
+
+translator:
+  dictionary: wenxin_en
+  enable_completion: true
+  enable_sentence: false
+  enable_user_dict: false

@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+__include: luna_pinyin_simp.schema:/
+schema:
+  schema_id: wenxin_pinyin_exact
+  name: 全拼
+  version: "1"
+  dependencies: [stroke]
+translator:
+  prism: wenxin_pinyin_exact
+  enable_correction: false
+  enable_word_completion: true
+speller:
+  algebra:
+    __patch:
+      - pinyin:/abbreviation

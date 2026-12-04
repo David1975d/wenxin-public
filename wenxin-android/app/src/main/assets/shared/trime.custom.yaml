@@ -1,0 +1,53 @@
+{
+  "patch": {
+    "name": "问心",
+    "preset_keys/Mode_switch/states": ["中文", "英文"],
+    "preset_keys/Keyboard_number/label": "123",
+    "preset_keys/Keyboard_symbols/label": "符",
+    "liquid_keyboard/keyboards": [],
+    "preset_keyboards/qwerty": {
+      "name": "问心基础键盘",
+      "author": "Wenxin, based on Trime",
+      "width": 10,
+      "height": 44,
+      "ascii_mode": 0,
+      "lock": true,
+      "keys": [
+        {"click": "q"}, {"click": "w"}, {"click": "e"}, {"click": "r"}, {"click": "t"},
+        {"click": "y"}, {"click": "u"}, {"click": "i"}, {"click": "o"}, {"click": "p"},
+        {"width": 5}, {"click": "a"}, {"click": "s"}, {"click": "d"}, {"click": "f"},
+        {"click": "g"}, {"click": "h"}, {"click": "j"}, {"click": "k"}, {"click": "l"}, {"width": 5},
+        {"click": "Shift_L", "width": 15}, {"click": "z"}, {"click": "x"}, {"click": "c"},
+        {"click": "v"}, {"click": "b"}, {"click": "n"}, {"click": "m"}, {"click": "BackSpace", "width": 15},
+        {"click": "Keyboard_number", "width": 15}, {"click": "Mode_switch", "width": 15},
+        {"click": ","}, {"click": "space", "long_click": "IME_switch", "width": 30},
+        {"click": "."}, {"click": "Return", "width": 20}
+      ]
+    },
+    "preset_keyboards/default": {"__include": "/preset_keyboards/qwerty"},
+    "preset_keyboards/letter": {
+      "__include": "/preset_keyboards/qwerty", "ascii_mode": 1,
+      "reset_ascii_mode": true, "lock": false
+    },
+    "preset_keyboards/number": {
+      "name": "数字", "width": 25, "height": 44, "ascii_mode": 1,
+      "keys": [
+        {"click": "KP_1"}, {"click": "KP_2"}, {"click": "KP_3"}, {"click": "BackSpace"},
+        {"click": "KP_4"}, {"click": "KP_5"}, {"click": "KP_6"}, {"click": "+"},
+        {"click": "KP_7"}, {"click": "KP_8"}, {"click": "KP_9"}, {"click": "-"},
+        {"click": "Keyboard_default"}, {"click": "KP_0"}, {"click": "Keyboard_symbols"}, {"click": "Return"}
+      ]
+    },
+    "preset_keyboards/symbols": {
+      "name": "符号", "width": 10, "height": 44, "ascii_mode": 1,
+      "keys": [
+        {"click": "!"}, {"click": "@"}, {"click": "#"}, {"click": "$"}, {"click": "%"},
+        {"click": "^"}, {"click": "&"}, {"click": "*"}, {"click": "("}, {"click": ")"},
+        {"click": "["}, {"click": "]"}, {"click": "{"}, {"click": "}"}, {"click": "<"},
+        {"click": ">"}, {"click": "/"}, {"click": "\\"}, {"click": "="}, {"click": "?"},
+        {"click": "Keyboard_default", "width": 20}, {"click": "Keyboard_number", "width": 20},
+        {"click": "space", "width": 30}, {"click": "BackSpace", "width": 15}, {"click": "Return", "width": 15}
+      ]
+    }
+  }
+}

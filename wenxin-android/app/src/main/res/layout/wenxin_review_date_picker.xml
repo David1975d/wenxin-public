@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DatePicker xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:calendarViewShown="false"
+    android:datePickerMode="spinner"
+    android:descendantFocusability="blocksDescendants"
+    android:saveEnabled="false"
+    android:spinnersShown="true" />
