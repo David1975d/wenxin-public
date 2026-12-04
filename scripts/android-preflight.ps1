@@ -1,4 +1,4 @@
-param([switch]$Build, [switch]$ReviewTests, [switch]$DeviceTests)
+param([switch]$Build, [switch]$ReviewTests, [switch]$DeviceTests, [switch]$Release)
 $ErrorActionPreference = 'Stop'
 $workspacePath = Split-Path -Parent $PSScriptRoot
 $sourcePath = Join-Path $workspacePath 'wenxin-android'
@@ -71,6 +71,11 @@ try {
         & .\gradlew.bat @proxyArguments :app:testDebugUnitTest -PwenxinReviewTests=true --tests 'com.osfans.trime.wenxin.ReviewContractTest'
     } elseif ($DeviceTests) {
         & .\gradlew.bat @proxyArguments :app:assembleDebug :app:assembleDebugAndroidTest
+    } elseif ($Release) {
+        if (-not $env:KEYSTORE_PROPERTIES -or -not (Test-Path -LiteralPath $env:KEYSTORE_PROPERTIES)) {
+            throw 'Set KEYSTORE_PROPERTIES to your private release signing properties file.'
+        }
+        & .\gradlew.bat @proxyArguments :app:assembleRelease
     } else {
         & .\gradlew.bat @proxyArguments :app:assembleDebug
     }
