@@ -12,6 +12,12 @@
 
 **[下载 0.3.45 预览版 APK](https://github.com/David1975d/wenxin-public/releases/tag/v0.3.45-preview.1)** · [安装与密钥配置](安装与配置.md)
 
+## 真机演示
+
+**[观看问心 Demo（2 分 29 秒）](https://github.com/David1975d/wenxin-public/releases/download/v0.3.45-preview.1/wenxin-demo.mp4)**
+
+演示将不同日期的脱敏输入片段集中到同一天，展示每日回顾、原文核对、表达分析和备忘录。
+
 ## 一天结束后，你会看到什么
 
 有些事当时只打了几个字，比如「终于把资料交了」；有些问题隔一阵又会提起，比如后天汇报该怎么讲。到了晚上，问心把这些线索放回同一天里，让你看见自己做了什么、又把心思放在了哪里。
